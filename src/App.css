@@ -1,0 +1,178 @@
+ :root {
+   --color-primary: #1E3A8A;
+   --color-secondary: #F59E0B;
+   --color-bg: #F9FAFB;
+   --color-text: #1F2937;
+ }
+
+body {
+   margin: 0;
+   font-family: "Open Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+   background-color: var(--color-bg);
+   color: var(--color-text);
+}
+
+h1, h2, h3, h4, h5 {
+   font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.App {
+   min-height: 100vh;
+   background-color: var(--color-bg);
+}
+
+/* --- Navbar --- */
+
+#header {
+   position: sticky;
+   top: 0;
+   left: 0;
+   z-index: 50;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   padding: 14px 72px;
+   background-color: #ffffff;
+   box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+   border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+   height: 72px;
+}
+
+#navbar {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+
+#navbar li {
+   list-style: none;
+   padding: 0 16px;
+   position: relative;
+}
+
+#navbar li a {
+   text-decoration: none;
+   font-size: 15px;
+   font-weight: 600;
+   color: var(--color-primary);
+   letter-spacing: 0.02em;
+   padding: 6px 12px;
+   border-radius: 9999px;
+   transition: all 0.25s ease;
+}
+
+#navbar li a:hover,
+#navbar li a.active {
+   background: rgba(30, 64, 175, 0.08);
+   color: var(--color-primary);
+}
+
+#mobile {
+   display: none;
+   align-items: center;
+}
+
+#close {
+   display: none;
+}
+
+@media (max-width:799px) {
+   .section-p1 {
+      padding: 40px 40px;
+   }
+
+   #navbar {
+      z-index: 999;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      position: fixed;
+      top: 0;
+      right: -300px;
+      height: 100vh;
+      width: 280px;
+      background-color: #ffffff;
+      box-shadow: 0px 40px 60px rgba(15, 23, 42, 0.35);
+      padding: 80px 0 0 16px;
+      transition: 0.3s;
+   }
+
+
+   #navbar.active {
+      right: 0px;
+   }
+
+   #navbar li {
+      margin-bottom: 25px;
+   }
+
+   #mobile {
+      display: flex;
+      align-items: center;
+   }
+
+   #mobile i {
+      color: var(--color-primary);
+      font-size: 24px;
+      padding-left: 20px;
+   }
+
+   #close {
+      position: absolute;
+      top: 24px;
+      left: 20px;
+      color: var(--color-primary);
+      font-size: 24px;
+      display: block;
+   }
+
+   .explore-content {
+      margin-top: 54%;
+     margin-left: -8%;
+     position: fixed;
+   }
+}
+
+@media(max-width:477px) {
+   #header {
+      padding: 10px 20px;
+   }
+   .explore-content {
+      margin-top: 95%;
+     margin-left: -20%;
+     position: fixed;
+   }
+
+/* Ensure the container does not cause overflow */
+/* Ensure the container does not cause overflow */
+.reveal-left, .reveal-right, .reveal-bottom {
+   width: 100%;
+   overflow-x: hidden;
+}
+
+
+}
+
+.logo1 {
+   width: 42%;
+   max-width: 170px;
+}
+
+
+.explore-content {
+   position: absolute;
+   top: 72px;
+   right: 40px;
+   width: 220px;
+   background-color: #f9fafb;
+   padding: 18px;
+   border-radius: 18px;
+   border: 1px solid rgba(148, 163, 184, 0.6);
+   z-index: 1000;
+   box-shadow: 0 18px 45px rgba(15, 23, 42, 0.25);
+}
+
+.explore-content h2 {
+   padding: 4px 0;
+}
